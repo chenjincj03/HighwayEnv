@@ -15,6 +15,17 @@
     <em>An episode of one of the environments available in HighwayEnv.</em>
 </p>
 
+## 本仓库新增：状态动力学学习与 MPC 实验
+
+本 fork 在原有 HighwayEnv 环境之上增加了数据采集、单步与多步动力学预测、物理/MLP MPC、闭环评测和数据覆盖实验。
+
+- [课程导航与实验范围](world_model/COURSE_MAP.md)
+- [第一课与运行说明](world_model/README.md)
+
+源码与讲解保存在 `world_model/`。数据、模型权重、运行日志和本地归档位于被 Git 忽略的 `artifacts/`；讲解中指向这些文件的链接用于本地运行结果，不随源码上传。当前环境重算已验证，干净机器安装尚未验证。
+
+## Upstream HighwayEnv
+
 A collection of environments for autonomous driving and tactical decision-making tasks. Originally developed by [Edouard Leurent](https://github.com/eleurent) and currently maintained by [Jin Huang](https://github.com/Trenza1ore).
 
 The documentation website is at [highway-env.farama.org](https://highway-env.farama.org), and we have a public discord server (which we also use to coordinate development work) that you can join here: https://discord.gg/bnJ6kubTg6

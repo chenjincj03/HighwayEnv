@@ -150,3 +150,8 @@ jupyter_execute
 .idea
 
 racetrack_oval_ppo/
+
+# Local world-model experiments, environments, and migration archives
+/artifacts/
+/.venv/
+/scripts/migrate_codex_archive.py
